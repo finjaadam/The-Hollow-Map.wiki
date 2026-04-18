@@ -6,5 +6,5 @@ Die Hauptidee des Spiels besteht darin, dass der Spieler sich anhand von Geräus
 
 # Gliederung des Wiki
 * [Nutzer-Handbuch](nutzer-handbuch)
-* [Technische Dokumentation](doku)
+* [Technische Dokumentation](dokumentation)
 
