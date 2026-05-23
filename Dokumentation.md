@@ -44,3 +44,29 @@ Durch die AutoLoad-Funktionalität von Godot werden drei Skripte und deren Funkt
 > Jeder Szenenwechsel sollte mittels des SceneLoaders vorgenommen werden.
 
 - `SaveData.gd` und `Settings.gd` ermöglichen es, von überall Daten session-übergreifend zu speichern. Die Daten werden in eine JSON-Datei gespeichert, und können nach bedarf gelesen und geschrieben werden. In die SaveData kommen Informationen zum Spieler wie der Anzeigename oder die Anzahl der gewonnenen Spiele. In die Einstellungen kommen ... die Einstellungen (Fullscreen, Lautstärke etc.).
+
+# Karte
+
+Ansprechpartner - Oliver
+
+Die Karte stellt eine dunkle schaurige Höhle dar, die in ihrem Aufbau von der Karte "Skeld" aus dem Spiel Among Us inspiriert ist. 
+Im Ordner 'map' findet sich ein 3D-Modell der Karte und die dazugehörige Textur.
+- modular-cave-final.glb
+- modular-cave-final_cave3_копия.png
+
+> [!IMPORTANT]
+> Licht von außerhalb der "Höhle" scheint in sie herein. Auf Sonnenlicht (DirectionalLight3D) sollte daher verzichtet werden...
+
+Eine Beispielszene befindet sich im 'res' Ordner: example_map.tscn
+
+Die Karte wurde aus diesem tile set von Sketchfab erstellt: 
+https://sketchfab.com/3d-models/modular-caves-66d33b65d4fc471db78a7e4da2232623
+
+## Begehbarkeit der Karte
+
+Die Begehbarkeit muss noch getestet werden!
+
+Aktuelle Importeinstellung von modular-cave-final.glb:
+- generate physics
+- Body-Type: StaticBody3D
+- Shape-Type: Trimesh
