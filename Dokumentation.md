@@ -21,12 +21,29 @@ Aktuell funktioniert Multiplayer mit einem LobbyID-System und läuft wie folgt a
 
 ## Was brauchen die einzelnen Szenen + Scripts damit Multiplayer funktioniert
 
-- `Networking.gd` nimmt eine `player_scene` an --> Das sollte unser All-in-one-Character (eingebette Bewegung, Kamera) die jeder der joined bekommt --> Ob es sich jz um "Player" oder "Monster" handelt muss glaube später entschieden werden
-- `Menu.gd` braucht eine "Welt-Szene" wo die ganze Action sich abspielt und wo die Player-Instanz (aus `player_scene`) reingespawned wird
-- In `world.tscn` gibt es ein `MultiplayerSpawner` Node, der benötigt ebenfalls in der `Autospawn-List` die `player_scene`
+- Die `World` Node in `world.tscn` nimmt eine `Player`-Scene im Editor an --> Player Szene ist das all-in-one Paket was jeder Spielende bekommt (Camera, Controls, Audio, ...)
+- In `world.tscn` gibt es ein `MultiplayerSpawner` Node, der benötigt ebenfalls in der `Autospawn-List` die `player.tscn`-Szene
 
 ---
-<br>
+
+# Proximity Voice Chat
+
+Ansprechpartner - Lâm
+
+Auch in diesem Bereich rettet die GodotSteam-Library (durch SteamworksSDK) den Tag. Sie kümmert sich auch hier um das ganze Low-Level-Handling von Audio-Übertragung, wodurch nur noch das Handling von 3D Audio durch Godot gemacht werden muss.
+
+Aktuell kann im `AudioController` Node folgende Variablen eingestellt werden:
+- `voice_max_distance` = Beschreibt maximale Distanz zwischen 2 Playern, wo man sich noch hören kann (danach hört man absolut nichts mehr)
+- `voice_unit_size` = Beschreibt wie schwach die Abnahme der Lautstärke bis zur `max_distance` ist. A.k.a. höher = man hört bis knapp zur max_distance andere lauter (glaube ich)
+
+Für mehr Infos [die docs abchecken](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer3d.html).
+
+Aktuell fehlt es noch an wichtigen Funktionen wie:
+- Reverb in Höhlen
+- Push-To-Talk
+- Im Menü richtiges Mikro auswählen (aktuell kann das nur im Godot Editor gemacht werden)
+
+---
 
 # Infrastruktur und Menü
 
