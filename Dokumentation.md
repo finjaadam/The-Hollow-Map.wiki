@@ -15,9 +15,11 @@ Aktuell funktioniert Multiplayer mit einem LobbyID-System und läuft wie folgt a
 
 1. Beide müssen **Steam** auf ihrem Gerät gestartet haben (sonst kann nicht auf SteamworksSDK zugegriffen werden)
 2. Beide starten das Spiel
-3. P1 hostet ein Spiel und rrhält eine LobbyID (aktuell nur in der Godot Konsole zu sehen)
-4. P2 joined dem Spiel in dem die LobbyID eingegeben wird
+3. P1 hostet ein Spiel. (Alte Version: nimmt sich LobbyID aus der Godot Konsole)
+4. P2 joined dem Spiel über die Serverliste (Gibt die LobbyID manuell ein und joined)
 5. Wenn alles klappt sollten sich beide sehen und jeder kann jeweils einen Charakter bewegen
+
+Aktuell ist jeder erstellte Server frei zugänglich.
 
 ## Was brauchen die einzelnen Szenen + Scripts damit Multiplayer funktioniert
 
