@@ -62,7 +62,7 @@ Durch die AutoLoad-Funktionalität von Godot werden drei Skripte und deren Funkt
 > [!IMPORTANT]
 > Jeder Szenenwechsel sollte mittels des SceneLoaders vorgenommen werden.
 
-- `SaveData.gd` und `Settings.gd` ermöglichen es, von überall Daten session-übergreifend zu speichern. Die Daten werden in eine JSON-Datei gespeichert, und können nach bedarf gelesen und geschrieben werden. In die SaveData kommen Informationen zum Spieler wie der Anzeigename oder die Anzahl der gewonnenen Spiele. In die Einstellungen kommen ... die Einstellungen (Fullscreen, Lautstärke etc.).
+- `SaveData.gd` und `Settings.gd` ermöglichen es, von überall Daten session-übergreifend zu speichern. Die Daten werden in eine JSON-Datei gespeichert, und können nach bedarf gelesen und geschrieben werden. In die SaveData kommen Informationen zum Spieler wie der Anzeigename oder die Anzahl der gewonnenen Spiele. In die Einstellungen kommen ... die Einstellungen (Fullscreen, Lautstärke etc.). Zu finden sind die beiden Dateien im [`user://`-Verzeichnis](https://docs.godotengine.org/en/stable/tutorials/io/data_paths.html#accessing-persistent-user-data-user).
 
 - Beim ersten Start des Spiels muss der Spieler einen Anzeigenamen zwischen 4 und 26 Zeichen angeben. Der Steam-Name wird als Vorschlag dafür eingefüllt.
 
