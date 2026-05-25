@@ -89,3 +89,19 @@ Aktuelle Importeinstellung von modular-cave-final.glb:
 - generate physics
 - Body-Type: StaticBody3D
 - Shape-Type: Trimesh
+
+# Sounddesign
+
+## Schritte
+Ansprechpartner - Emma
+
+Für die Wiedergabe von Schrittgeräuschen gibt es drei Skripte:
+1. `AreaSoundManager.gd` – Wird als SoundManager global (AutoLoad) bereitgestellt und durchsucht beim Start den angegebenen Ordner zu den Footstep-Sounds nach Unterordnern. Jeder Unterordner entspricht einem Oberflächentyp (STONE, GRAVEL, WATER, WOOD, SAND) und muss alle .mp3-Dateien enthalten, die für diese Oberfläche abgespielt werden sollen. Das Skript stellt die Funktion `get_footstep(surface: SurfaceType)` bereit, die zufällig einen Sound aus dem passenden Ordner auswählt.
+
+2. `MapArea.gd` – Wird auf eine Area3D in der Map angewendet und legt über eine Variable den _surface_type_ fest, welcher als Oberflächentyp in dieser Region gilt. Beim Start registriert sich die Region in der Gruppe _footstep_region_, damit sie vom `FootstepController.gd` erkannt wird.
+
+3. `FootstepController.gd` – Hängt am Player (Node3D) und erzeugt automatisch einen kugelförmigen Area3D-Detektor unterhalb des Spielers. Sobald der Detektor eine FootstepRegion überlappt, wechselt der Controller auf deren Oberflächentyp. Die Methode `tick(on_floor, is_moving, delta)` wird vom Player-Skript aufgerufen und spielt einen zufälligen Schritt-Sound der aktuellen Oberfläche ab. Verlässt der Spieler eine Region, wird auf die letzte bekannte Region zurückgegriffen, andernfalls auf STONE als Standard.
+In diesem Skript kann außerdem über drei Variablen Einstellungen getätigt werden:
+- `footstep_interval` – Wartezeit in Sekunden zwischen zwei Schrittgeräuschen
+- `detector_radius` – Reichweite der unsichtbaren Kugel, die nach Fußboden-Regionen sucht
+- `detector_offset` – Position dieser Kugel relativ zum Spieler
