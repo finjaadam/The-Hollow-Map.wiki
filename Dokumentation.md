@@ -64,6 +64,17 @@ Durch die AutoLoad-Funktionalität von Godot werden drei Skripte und deren Funkt
 
 - `SaveData.gd` und `Settings.gd` ermöglichen es, von überall Daten session-übergreifend zu speichern. Die Daten werden in eine JSON-Datei gespeichert, und können nach bedarf gelesen und geschrieben werden. In die SaveData kommen Informationen zum Spieler wie der Anzeigename oder die Anzahl der gewonnenen Spiele. In die Einstellungen kommen ... die Einstellungen (Fullscreen, Lautstärke etc.).
 
+- Beim ersten Start des Spiels muss der Spieler einen Anzeigenamen zwischen 4 und 26 Zeichen angeben. Der Steam-Name wird als Vorschlag dafür eingefüllt.
+
+## Einstellungen
+
+Über die Einstellungs-Menüs können folgende Einstellungen persistiert werde:
+- Audioeinstellungen für 4 verschiedene Busse: Master, Musik, Effekte und Voice-Chat
+- Der Anzeigename des Spielers
+- Videoeinstellungen: Vollbild, Fenster-Auflösung, VSync, Anzeigen des Ladebildschirms
+
+---
+
 # Karte
 
 Ansprechpartner - Oliver
@@ -89,6 +100,8 @@ Aktuelle Importeinstellung von modular-cave-final.glb:
 - generate physics
 - Body-Type: StaticBody3D
 - Shape-Type: Trimesh
+
+---
 
 # Sounddesign
 
