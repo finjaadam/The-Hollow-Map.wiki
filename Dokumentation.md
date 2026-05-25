@@ -41,9 +41,24 @@ Aktuell kann im `AudioController` Node folgende Variablen eingestellt werden:
 Für mehr Infos [die docs abchecken](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer3d.html).
 
 Aktuell fehlt es noch an wichtigen Funktionen wie:
-- Reverb in Höhlen
 - Push-To-Talk
 - Im Menü richtiges Mikro auswählen (aktuell kann das nur im Godot Editor gemacht werden)
+
+---
+
+# Raytraced Audio
+
+Anspreachpartner – Lâm
+
+Nachdem 3D Audio in Form des Proximity-VoiceChats hinzugefügt wurde, die abhängig von Distanz und Richtung die Lautstärke regulierte und so einen 3D-Audio-Effekt erstellt, wurde das ganze System um 🗣️ **RAYTRACED AUDIO** 🗣️ erweitert. Raytraced Audio ist eine Technik, die es erlaubt, Sounds abhängig von der Umgebung mit Echo und Dämpfung angepasst zu hören, indem Strahlen vom Zuhörer aus geschossen werden und Geräuschquellen abhängig von Abstand und Wänden anzupassen.
+
+Das ganze geschieht über das [Raytraced-Audio Plugin](https://github.com/WhoStoleMyCoffee/raytraced-audio), die dann nur noch implementiert werden musste. Der eigene Player bekommt in seiner Weltszene seine "Ohren" (RaytracedAudioListener) und jeder andere Player (in der eigenen Instanz seines Spiels) bekommt die Lautsprecher wo die Rays des Listeners durchfliegen.
+
+Innerhalb des RaytracedAudioPlayer3D im Audiocontroller können Einstellungen getroffen werden wie Mic-Lautstärke (VolumeDB) oder die maximale Distanz, ab dem man sich nicht mehr hört (max_distance) etc etc.
+
+Innerhalb des RaytracedAudioListener (der erst bei runtime erstellt wird) kann dann sowas wie Echo-Stärke und Muffling-Stärke und andere Sachen eingestellt werden.
+
+Es braucht nichts weiteres, um Raytraced Audio zu testen, einfach in eine Welt reinspringen und mit anderen ausprobieren ^^
 
 ---
 
