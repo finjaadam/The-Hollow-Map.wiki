@@ -119,9 +119,9 @@ Aktuelle Importeinstellung von modular-cave-final.glb:
 ---
 
 # Sounddesign
+Ansprechpartner - Emma
 
 ## Schritte
-Ansprechpartner - Emma
 
 Für die Wiedergabe von Schrittgeräuschen gibt es drei Skripte:
 1. `AreaSoundManager.gd` – Wird als SoundManager global (AutoLoad) bereitgestellt und durchsucht beim Start den angegebenen Ordner zu den Footstep-Sounds nach Unterordnern. Jeder Unterordner entspricht einem Oberflächentyp (STONE, GRAVEL, WATER, WOOD, SAND) und muss alle .mp3-Dateien enthalten, die für diese Oberfläche abgespielt werden sollen. Das Skript stellt die Funktion `get_footstep(surface: SurfaceType)` bereit, die zufällig einen Sound aus dem passenden Ordner auswählt.
@@ -133,3 +133,14 @@ In diesem Skript kann außerdem über drei Variablen Einstellungen getätigt wer
 - `footstep_interval` – Wartezeit in Sekunden zwischen zwei Schrittgeräuschen
 - `detector_radius` – Reichweite der unsichtbaren Kugel, die nach Fußboden-Regionen sucht
 - `detector_offset` – Position dieser Kugel relativ zum Spieler
+
+## Menü
+
+Für die Wiedergabe von Hintergrund-Musik und Button-Sounds im Menü gibt es ein neues Skript:
+
+**MenuSoundManager.gd** – Wird als globaler SoundManager (AutoLoad) bereitgestellt und initialisiert drei Audio-Player (Musik, Ambient, Soundeffekte). Der Manager verbindet sich mit dem `scene_loading_finished`-Signal des `SceneLoader`, um bei jedem Szenenwechsel automatisch zu prüfen, ob die aktuelle Szene in der Gruppe `main_menu` ist. Ist das der Fall, werden Menü-Musik und Ambient-Timer gestartet – andernfalls gestoppt. Der Ambient-Timer spielt in zufälligen Abständen (5–20 Sekunden) eine der .mp3-Dateien aus `res://audio/music/menu/ambient/` ab. Die Funktion `connect_button_sounds(root)` wird für jede Szene aufgerufen und durchsucht rekursiv alle Button-Nodes (inkl. CheckBox, OptionButton) nach `pressed`- bzw. `item_selected`-Signalen und verbindet sie mit dem Klick-Sound.
+
+_Zusätzlich ist es wichtig zu wissen, dass ..._
+- **PauseMenu.gd** – Das PauseMenu wird nicht über den SceneLoader, sondern dynamisch erzeugt und als Kind des aktuellen Szenenbaums eingefügt. Daher feuert das `scene_loading_finished`-Signal hier nicht. Stattdessen ruft das PauseMenu in `_ready()` selbst `MenuSoundManager.connect_button_sounds(self)` auf, um seine Buttons mit Sounds zu verbinden.
+
+- Die **Hauptmenü-Szenen** fügen sich in `_ready()` mit `add_to_group("main_menu")` zur gleichnamigen Gruppe hinzu. Szenen außerhalb dieser Gruppe lösen keine Menü-Hintergrund-Musik aus.
