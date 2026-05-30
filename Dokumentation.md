@@ -119,9 +119,9 @@ Aktuelle Importeinstellung von modular-cave-final.glb:
 ---
 
 # Sounddesign
-Ansprechpartner - Emma
 
 ## Schritte
+Ansprechpartner - Emma
 
 Für die Wiedergabe von Schrittgeräuschen gibt es drei Skripte:
 1. `AreaSoundManager.gd` – Wird als SoundManager global (AutoLoad) bereitgestellt und durchsucht beim Start den angegebenen Ordner zu den Footstep-Sounds nach Unterordnern. Jeder Unterordner entspricht einem Oberflächentyp (STONE, GRAVEL, WATER, WOOD, SAND) und muss alle .mp3-Dateien enthalten, die für diese Oberfläche abgespielt werden sollen. Das Skript stellt die Funktion `get_footstep(surface: SurfaceType)` bereit, die zufällig einen Sound aus dem passenden Ordner auswählt.
@@ -135,6 +135,7 @@ In diesem Skript kann außerdem über drei Variablen Einstellungen getätigt wer
 - `detector_offset` – Position dieser Kugel relativ zum Spieler
 
 ## Menü
+Ansprechpartner - Emma
 
 Für die Wiedergabe von Hintergrund-Musik und Button-Sounds im Menü gibt es ein neues Skript:
 
