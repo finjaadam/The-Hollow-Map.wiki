@@ -109,12 +109,22 @@ https://sketchfab.com/3d-models/modular-caves-66d33b65d4fc471db78a7e4da2232623
 
 ## Begehbarkeit der Karte
 
-Die Begehbarkeit muss noch getestet werden!
+> [!IMPORTANT]
+> Die Begehbarkeit muss noch getestet werden!
 
 Aktuelle Importeinstellung von modular-cave-final.glb:
 - generate physics
 - Body-Type: StaticBody3D
 - Shape-Type: Trimesh
+
+## Gestaltung der Karte
+
+Es wurde mehrere Objekte von Sketchfab eingefügt. Diese sind:
+- Zweige: https://skfb.ly/6FVsB
+- Jukebox: https://skfb.ly/6xuMU
+- Lagerfeuer: https://skfb.ly/6Vysv
+
+Zweige liegen am Boden der Sound-Zonen, in denen Holzgeräusche gehört werden sollen. 
 
 ---
 
