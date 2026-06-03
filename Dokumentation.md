@@ -126,6 +126,9 @@ Es wurde mehrere Objekte von Sketchfab eingefügt. Diese sind:
 
 Zweige liegen am Boden der Sound-Zonen, in denen Holzgeräusche gehört werden sollen. 
 
+> [!IMPORTANT]
+> Externe Assets im .gltf Format sollte in einem Ordner res/assets/[asset-name] (z.B. res/assets/camp_fire) gespeichert werden, damit deren meist gleichnamige scene.bin Dateien sich nicht gegenseitig überschreiben. Daraus würde ein missing-dependencies-Fehler resultieren, der erst nach einem Neuimport des .gltf-Objekts erkenntlich wird.
+
 ---
 
 # Sounddesign
