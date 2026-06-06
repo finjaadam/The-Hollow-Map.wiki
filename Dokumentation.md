@@ -158,3 +158,11 @@ _Zusätzlich ist es wichtig zu wissen, dass ..._
 - **PauseMenu.gd** – Das PauseMenu wird nicht über den SceneLoader, sondern dynamisch erzeugt und als Kind des aktuellen Szenenbaums eingefügt. Daher feuert das `scene_loading_finished`-Signal hier nicht. Stattdessen ruft das PauseMenu in `_ready()` selbst `MenuSoundManager.connect_button_sounds(self)` auf, um seine Buttons mit Sounds zu verbinden.
 
 - Die **Hauptmenü-Szenen** fügen sich in `_ready()` mit `add_to_group("main_menu")` zur gleichnamigen Gruppe hinzu. Szenen außerhalb dieser Gruppe lösen keine Menü-Hintergrund-Musik aus.
+
+## Sounds für Assets & Atmosphäre
+Ansprechpartner - Emma
+
+Assets:
+- Lagerfeuer: In der Nähe ist ein entsprechendes Knistern der Glut/des Lagerfeuers zu hören.
+- Jukebox: Beim Berühren der Jukebox wird kurz ein von drei Sounds zufällig abgespielt. Dadurch können andere auf den Spieler aufmerksam werden.
+
