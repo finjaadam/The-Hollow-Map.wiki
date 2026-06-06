@@ -166,3 +166,26 @@ Assets:
 - Lagerfeuer: In der Nähe ist ein entsprechendes Knistern der Glut/des Lagerfeuers zu hören.
 - Jukebox: Beim Berühren der Jukebox wird kurz ein von drei Sounds zufällig abgespielt. Dadurch können andere auf den Spieler aufmerksam werden.
 
+# Menu Design
+
+Ansprechpartner - Sandra 
+
+Für das Anpassen des Menu Design wird ein Project Theme verwendet.
+
+## Project Theme 
+
+Unter `Projekt>Projekteinstellungen>GUI>Theme>Benutzerdefiniert` wird die `theme.tres` zu finden unter `The-Hollow-Map/ui/theme.tres` als Project Theme festgelegt. 
+
+Mit Klick auf die `theme.tres` können die einzelnen Elemente (`Buttons`, `Label`,…) angepasst werden. Anschließend überschreibt es das Design für alle gleichen Elemente.
+
+Aktuell wurden die **Schriftart** und **Schriftgröße** von den Elementen `Button`, `Label`, `LineEdit`, `OptionButton` und `RichtTextLabel` verändert. Weitere Elemente können über das `+` hinzugefügt und angepasst werden.
+
+## Fonts 
+
+Die Fonts sind im Ordner `The-Hollow-Map\ui\screens\menu\fonts` zu finden. Für Buttons und Label wird `Kust` verwendet. Für normalen Text `NotoSans`. Der Text kann im Project Theme `theme.tres` den Elementen zugewiesen werden. 
+
+## Theme Overrides
+
+Das Theme kann für einzelne Elemente auch überschrieben werden. Dafür wird das Element ausgewählt und rechts im **Inspector** unter **Theme Overides** verändert. 
+Aktuell betrifft das die Label für die Prozentanzeige in den Audio-Einstellungen.
+
