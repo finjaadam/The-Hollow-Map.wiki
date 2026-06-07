@@ -89,7 +89,23 @@ Durch die AutoLoad-Funktionalität von Godot werden drei Skripte und deren Funkt
 - Videoeinstellungen: Vollbild, Fenster-Auflösung, VSync, Anzeigen des Ladebildschirms
 
 ---
+# Monster
 
+Ansprechpartner: Oliver
+
+Das Monster steht aktuell in der Mitte der Karte, wo lediglich seine Idle-Animation abgespielt wird.
+
+Das Monster soll ein spielbarer Charakter werden. In Vorbereitung darauf wurde eine CharacterBody3D-Node "Monster" in der Szene "map" erstellt. Dieser wurde die blob_monster.tscn, eine CollisionShape3D und ein AnimationTree untergeordnet.
+
+##Animation
+Im importierten Modell war bereits eine Animation vorhanden "mixamo_com". In den erweiterten Importeinstellungen des Modells wurde die Loop-Eigenschaft der Animation auf 'linear' gestellt.
+Es wurde der Monster-Node eine AnimationTree-Node hinzugefügt. Diese steuert die Animation des Monsters. Desweiteren wurden in ihr die wesentlichen Eigenschaften zugewiesen:
+- Anim Player = AnimationPlayer (des Monstes)
+- Parameters > 'Playback' = AnimationNodeStateMachinePlayback
+- Active = true
+- Animation "mixamo_com" (Idle-Animation) im Tab 'AnimationTree' von der Node AnimationTree hinzugefügt und mit Start verbunden.
+
+---
 # Karte
 
 Ansprechpartner - Oliver
