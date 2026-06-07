@@ -154,6 +154,7 @@ Die Türen öffnen erst, wenn alle Spieler:innen in der Area vor einer gemeinsam
 ---
 # Schlüssel
 Ansprechpartnerin - Finja
+
 Schlüssel können aufgesammelt werden und werden dem Teaminventar hinzugefügt. Es können nur so viele Schlüssel aufgehoben werden, wie Spieler im Team vorhanden sind. Die Schlüssel können nicht wieder verloren werden.
 
 ---
