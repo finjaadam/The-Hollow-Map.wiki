@@ -21,11 +21,6 @@ Aktuell funktioniert Multiplayer mit einem LobbyID-System und läuft wie folgt a
 
 Aktuell ist jeder erstellte Server frei zugänglich.
 
-## Was brauchen die einzelnen Szenen + Scripts damit Multiplayer funktioniert
-
-- Die `World` Node in `world.tscn` nimmt eine `Player`-Scene im Editor an --> Player Szene ist das all-in-one Paket was jeder Spielende bekommt (Camera, Controls, Audio, ...)
-- In `world.tscn` gibt es ein `MultiplayerSpawner` Node, der benötigt ebenfalls in der `Autospawn-List` die `player.tscn`-Szene
-
 ---
 
 # Proximity Voice Chat
