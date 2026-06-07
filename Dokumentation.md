@@ -17,7 +17,12 @@ Aktuell funktioniert Multiplayer mit einem LobbyID-System und läuft wie folgt a
 2. Beide starten das Spiel
 3. P1 hostet ein Spiel. (Alte Version: nimmt sich LobbyID aus der Godot Konsole)
 4. P2 joined dem Spiel über die Serverliste (Gibt die LobbyID manuell ein und joined)
-5. Wenn alles klappt sollten sich beide sehen und jeder kann jeweils einen Charakter bewegen
+5. Wenn alles klappt sollten sich beide in einer Lobby-UI befinden, wo
+  - Liste an Spielenden angezeigt
+  - "Bereit" gedrückt
+  - Servername geändert
+  - Start (wenn alle bereit sind) gedrückt werden kann
+6. Nach Start werden alle Spielende in die Welt teleportiert und jeweils einer Rolle (Spielende, Monster) zugeordnet
 
 Aktuell ist jeder erstellte Server frei zugänglich.
 
