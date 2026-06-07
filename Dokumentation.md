@@ -94,8 +94,6 @@ Durch die AutoLoad-Funktionalität von Godot werden drei Skripte und deren Funkt
 Ansprechpartner: Oliver
 
 Das Monster steht aktuell in der Mitte der Karte, wo lediglich seine Idle-Animation abgespielt wird.
-Es wude aus Sketchfab als .gltf importiert:
-https://sketchfab.com/3d-models/blob-monster-cea04aa089c14983b5896f8785771b7c#download
 
 Das Monster soll ein spielbarer Charakter werden. In Vorbereitung darauf wurde eine CharacterBody3D-Node "Monster" in der Szene "map" erstellt. Dieser wurde die blob_monster.tscn, eine CollisionShape3D und ein AnimationTree untergeordnet.
 
@@ -151,7 +149,7 @@ Zweige liegen am Boden der Sound-Zonen, in denen Holzgeräusche gehört werden s
 Ansprechpartnerin - Finja
 
 Es gibt mögliche Spawn-Points für die Ausgänge, von denen zwei ausgewählt werden.
-Die Türen öffnen erst, wenn alle Spieler:innen in der Area vor einer gemeinsamen Tür stehen. Die Logik dazu findet sich in `ExitDoor.gd`.
+Die Türen öffnen erst, wenn alle Spieler:innen in der Area vor einer gemeinsamen Tür stehen UND Anzahl gesammelter Schlüssel == Anzahl Spieler:innen im Team.Die Logik dazu findet sich in `ExitDoor.gd`.
 ---
 
 # Sounddesign
