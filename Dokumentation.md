@@ -94,6 +94,8 @@ Durch die AutoLoad-Funktionalität von Godot werden drei Skripte und deren Funkt
 Ansprechpartner: Oliver
 
 Das Monster steht aktuell in der Mitte der Karte, wo lediglich seine Idle-Animation abgespielt wird.
+Es wude aus Sketchfab als .gltf importiert:
+https://sketchfab.com/3d-models/blob-monster-cea04aa089c14983b5896f8785771b7c#download
 
 Das Monster soll ein spielbarer Charakter werden. In Vorbereitung darauf wurde eine CharacterBody3D-Node "Monster" in der Szene "map" erstellt. Dieser wurde die blob_monster.tscn, eine CollisionShape3D und ein AnimationTree untergeordnet.
 
