@@ -88,6 +88,10 @@ Durch die AutoLoad-Funktionalität von Godot werden drei Skripte und deren Funkt
 - Der Anzeigename des Spielers
 - Videoeinstellungen: Vollbild, Fenster-Auflösung, VSync, Anzeigen des Ladebildschirms
 
+## Pausebildschirm
+
+Jeder Spieler kann im Spiel über 'Esc' Einstellungen öffnen und anpassen. Das Spiel läuft dabei im Hintergrund weiter, der Spieler wird aber stummgestellt.
+
 ---
 # Monster
 
