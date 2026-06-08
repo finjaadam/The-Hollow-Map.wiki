@@ -28,6 +28,27 @@ Aktuell ist jeder erstellte Server frei zugänglich.
 
 ---
 
+# Charaktere
+
+Es gibt zwei Rollen in unserem Spiel die jeweils zum Start des Spiels verteilt werden:
+- das Monster, welches die Spielenden jagd
+- die Spielenden, die versuchen vor dem Monster zu fliehen und gleichzeitig Schlüssel einsammeln müssen, um zu entkommen
+
+Der Code wurde dafür wie folgt aufgebaut:
+
+Die Oberklasse `General_Player` beinhaltet Funktionen und Elemente, die sowohl das Monster als auch die Spielenden benötigen
+- Dazu gehörten unter anderem: (Kamera)-Bewegung, Proximity-Voice-Chat, Raytraced-Audio, ...
+- ohne die Oberklasse müssten wir Änderungen stetig an zwei Stellen abändern, was wiederum zu Fehlern führen kann
+
+>[!IMPORTANT]
+> Alle notwenigen Variablen für die Oberklasse müssen bei der Monster und Player-Szene jeweils reingezogen werden (z.B. Camera3D, Footstep-Controller, CanvasLayer, ...)
+
+Aus der Oberklasse `General_Player` erben die Sub-Klassen `Monster` und `Player`
+  - Diese besitzen bereits die Funktion `on_ready` die bei der Oberklasse überschrieben wird (on_ready triggert, wenn _ready in der Oberklasse getriggert wird)
+  - ansonsten können in den Sub-Klassen jeweils rollenspezifischer Code geschrieben werden
+
+---
+
 # Proximity Voice Chat
 
 Ansprechpartner - Lâm
