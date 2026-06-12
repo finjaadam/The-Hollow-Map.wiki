@@ -181,6 +181,13 @@ Die Türen öffnen erst, wenn alle Spieler:innen in der Area vor einer gemeinsam
 Ansprechpartnerin - Finja
 
 Schlüssel können aufgesammelt werden und werden dem Teaminventar hinzugefügt. Es können nur so viele Schlüssel aufgehoben werden, wie Spieler im Team vorhanden sind. Die Schlüssel können nicht wieder verloren werden.
+Die Schlüsselanzahl wird nur den Spieler:innen angezeigt, nicht dem Monster.
+
+---
+# Teamleben/Sauerstoff
+Die Spieler:innen haben gemeinsame Leben in Form von Sauerstoff. Es gibt 50 Leben pro Spieler:in.
+Wenn Sauerstoff abgezogen wird, wird getestet ob dieser <= 0 ist --> wenn ja gewinnt das Monster.
+Die Teamleben werden nur den Spieler:innen angezeigt, nicht dem Monster.
 
 ---
 
