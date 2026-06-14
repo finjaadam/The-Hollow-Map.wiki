@@ -113,6 +113,10 @@ Durch die AutoLoad-Funktionalität von Godot werden drei Skripte und deren Funkt
 
 Jeder Spieler kann im Spiel über `Esc` Einstellungen öffnen und anpassen. Das Spiel läuft dabei im Hintergrund weiter, der Spieler wird aber stummgestellt.
 
+## Endbildschirm
+
+Wenn die Spieler oder das Monster das Spiel gewinnen, werden alle Spieler auf Endbildschirme geschickt. Dafür muss nur die Funktion `end_game.rpc(playerVictory)` aufgerufen werden. Dabei bleiben alle mit dem Steam-Host verbunden, und können wählen ob sie wieder in die Lobby gehen wollen oder ins Hauptmenü verlassen wollen. Derweile können auch neue Spieler der Lobby beitreten.
+
 ---
 # Monster
 
