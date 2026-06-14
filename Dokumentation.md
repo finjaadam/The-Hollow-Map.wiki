@@ -195,6 +195,12 @@ Wenn Sauerstoff abgezogen wird, wird getestet ob dieser <= 0 ist --> wenn ja gew
 Die Teamleben werden nur den Spieler:innen angezeigt, nicht dem Monster.
 
 ---
+# Minispiel Items
+Die Minispiel-Items sind Angeln, Steinäxte und Runen.
+Auf der Karte spawnen pseudo zufällig (mögliche Spawnpoints festgelegt) die Items.
+Bisher gibt es keine unterschiedlichen Runen, noch verschwinden die restlichen Spitzäxte z. B. wenn eine Spitzaxt aufgehoben wird, noch wird das im Inventar gespeichert
+
+---
 
 # Sounddesign
 
