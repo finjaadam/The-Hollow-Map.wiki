@@ -277,3 +277,7 @@ Die Fonts sind im Ordner `The-Hollow-Map\ui\screens\menu\fonts` zu finden. Für 
 Das Theme kann für einzelne Elemente auch überschrieben werden. Dafür wird das Element ausgewählt und rechts im **Inspector** unter **Theme Overides** verändert. 
 Aktuell betrifft das die Label für die Prozentanzeige in den Audio-Einstellungen.
 
+# Brettspiel
+
+Die Anleitung des zugehörigen Brettspiels für das Spiel ist im Ordner `board game instructions` zu finden.
+
