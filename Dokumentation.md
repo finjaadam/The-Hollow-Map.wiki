@@ -52,6 +52,9 @@ Aus der Oberklasse `General_Player` erben die Sub-Klassen `Monster` und `Player`
 
 Um Position und andere Werte zu syncen, nutzen wir den `MultiplayerSynchronizer` Node, der jeweils in Player und Monster verbaut ist. Wichtig: Um bestimmte Properties von Spielenden zu syncen (wie halt Rotation oder Position) muss das unten im Reiter "Replication" festgelegt werden.
 
+> [!IMPORTANT]
+> Wichtiges Learning: `MulitplayerSync` updated die Replication-Properties **ohne** Interpolation vom vorherigen Zustand. D.h. Remote-Spielende machen "Micro-Jumps" weil halt die Position dazwischen nicht interpoliert wird. Das kann behoben werden, indem eine extra Variable e.g. `network_position` immer nach einer Positionsänderung (durch `move_and_slide()`) durch `position` geupdated wird. Die `network_position` property wird statt der eigentlichen Position im MultiplayerSynchronizer gesynced. Anschließend müssen NUR remote player im `process` die aktuelle Position mit der neuen Network-Position mit `lerp()` interpolieren.
+
 ## Modell-Animationen
 
 Animationen erfolgen über den `AnimationPlayer` in Kombination mit dem `AnimationTree` innerhalb des AnimationTrees gibt es einen Pfad zwischen `Idle` und `Walk` Animation, welche von der property `velocity`  beeinflusst wird. Ist also velocity == 0 --> Idle, bei velocity > 0 --> Walk
