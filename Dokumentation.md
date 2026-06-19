@@ -47,6 +47,24 @@ Aus der Oberklasse `General_Player` erben die Sub-Klassen `Monster` und `Player`
   - Diese besitzen bereits die Funktion `on_ready` die bei der Oberklasse überschrieben wird (on_ready triggert, wenn _ready in der Oberklasse getriggert wird)
   - ansonsten können in den Sub-Klassen jeweils rollenspezifischer Code geschrieben werden
 
+
+## Charaktere-Sync
+
+Um Position und andere Werte zu syncen, nutzen wir den `MultiplayerSynchronizer` Node, der jeweils in Player und Monster verbaut ist. Wichtig: Um bestimmte Properties von Spielenden zu syncen (wie halt Rotation oder Position) muss das unten im Reiter "Replication" festgelegt werden.
+
+## Modell-Animationen
+
+Animationen erfolgen über den `AnimationPlayer` in Kombination mit dem `AnimationTree` innerhalb des AnimationTrees gibt es einen Pfad zwischen `Idle` und `Walk` Animation, welche von der property `velocity`  beeinflusst wird. Ist also velocity == 0 --> Idle, bei velocity > 0 --> Walk
+
+Wichtig zu erwähnen, dass bei neu hinzugefügten Animationen folgende Schritte gemacht werden sollten (doppelklick auf .fbx-Datei):
+- beim Skeleton3D eine BoneMap mit SkeletonProfileHumanoid hinzufügen (Profile sollte alles grün sein, ansonten müssen die dazugehörigen Knochen noch ausgewählt werden)
+- Animation selber (zB. `mixamo_com`) auf Loop stellen + als extra Datei sichern
+- Reimport drücken
+
+Anschließend kann nämlich in der animation_library eine neue AKTION hinzugefügt und die neu erstellte Animations-Datei direkt eingebettet werden.
+
+Für mehr Info gerne [dieses Video](https://www.youtube.com/watch?v=Eo0QKDzJ4eo&t=406s) abchecken.
+
 ---
 
 # Proximity Voice Chat
