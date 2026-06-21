@@ -247,6 +247,9 @@ Das Monster hat 3 Fähigkeiten, die jeweils nach Aktivierung eine bestimmte Cool
 
 Das ganze Fähigkeiten-System wird gemanged durch den `AbilitySystem` Node im Monster.tscn. Bei neuen Fähigkeiten muss das Skript `MonsterAbility` erweitert werden und an ein neues MonsterAbility-Objekt.tres angehangen werden. Anschließend kann die Fähigkeit in die List des Ability-Systems implementiert werden.
 
+# Monster-Aura
+Das Monster besitzt eine Aura rund um sich herum. Sobald Spielende zu nahe kommen, bekommen sie eine feste Anzahl an Schaden / Leben abgezogen pro Zeitabstand.
+
 ---
 # Sounddesign
 
