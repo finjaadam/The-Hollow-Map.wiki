@@ -224,7 +224,7 @@ Die Schlüsselanzahl wird nur den Spieler:innen angezeigt, nicht dem Monster.
 Die Spieler:innen haben gemeinsame Leben in Form von Sauerstoff. Es gibt 50 Leben pro Spieler:in.
 Der Sauerstoff wird mit der Zeit weniger.
 Wenn Sauerstoff abgezogen wird, wird getestet ob dieser <= 0 ist --> wenn ja gewinnt das Monster.
-Die Teamleben werden nur den Spieler:innen angezeigt, nicht dem Monster.
+Die Teamleben werden nur den Spieler:innen angezeigt, nicht dem Monster. Es wird als Progressbar angezeigt (ohne Text). Ästethischer und am Ende Nervenkitzel, wie viele Leben es denn noch etwa sind.
 
 ---
 # Minispiel Items
