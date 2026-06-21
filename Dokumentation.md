@@ -239,6 +239,15 @@ Der Spieler kann per Taste F eine Taschenlampe für 3 Sekunden aktivieren, die L
 
 ---
 
+# Monster-Fähigkeiten
+Das Monster hat 3 Fähigkeiten, die jeweils nach Aktivierung eine bestimmte Cooldown-Zeit besitzen. Aktuell kann das Monster:
+- Sprinten (Erhöhte Laufgeschwindigkeit)
+- Riechen (Kann für einen kurzen Moment alle Spielenden durch die Wand sehen)
+- Fallen legen (wenn Spielende reinlaufen, bleiben sie für einige Zeit eingefroren stehen, Spielende können aber auch in die Nähe der Falle und diese entschärfen)
+
+Das ganze Fähigkeiten-System wird gemanged durch den `AbilitySystem` Node im Monster.tscn. Bei neuen Fähigkeiten muss das Skript `MonsterAbility` erweitert werden und an ein neues MonsterAbility-Objekt.tres angehangen werden. Anschließend kann die Fähigkeit in die List des Ability-Systems implementiert werden.
+
+---
 # Sounddesign
 
 ## Schritte
