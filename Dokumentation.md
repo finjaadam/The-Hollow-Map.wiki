@@ -221,6 +221,7 @@ Die Schlüsselanzahl wird nur den Spieler:innen angezeigt, nicht dem Monster.
 
 ---
 # Teamleben/Sauerstoff
+Ansprechpartnerin - Finja
 Die Spieler:innen haben gemeinsame Leben in Form von Sauerstoff. Es gibt 50 Leben pro Spieler:in.
 Der Sauerstoff wird mit der Zeit weniger.
 Wenn Sauerstoff abgezogen wird, wird getestet ob dieser <= 0 ist --> wenn ja gewinnt das Monster.
@@ -228,9 +229,11 @@ Die Teamleben werden nur den Spieler:innen angezeigt, nicht dem Monster. Es wird
 
 ---
 # Minispiel Items
+Ansprechpartnerin - Finja
 Die Minispiel-Items sind Angeln, Steinäxte und Runen.
 Auf der Karte spawnen pseudo zufällig (mögliche Spawnpoints festgelegt) die Items.
-Bisher gibt es keine unterschiedlichen Runen, noch verschwinden die restlichen Spitzäxte z. B. wenn eine Spitzaxt aufgehoben wird, noch wird das im Inventar gespeichert
+Es gibt 3 verschiedene Runentypen (cosmic, nature, water). Diese haben unterschiedliches Aussehen. Von jedem Runentyp werden jeweils zwei Runen gespawned (also insgesamt 6 Runen).
+Bisher verschwinden die restlichen Spitzäxte nicht z. B. wenn eine Spitzaxt aufgehoben wird, noch wird das nicht im Inventar gespeichert.
 
 ---
 
