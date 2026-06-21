@@ -233,7 +233,8 @@ Ansprechpartnerin - Finja
 Die Minispiel-Items sind Angeln, Steinäxte und Runen.
 Auf der Karte spawnen pseudo zufällig (mögliche Spawnpoints festgelegt) die Items.
 Es gibt 3 verschiedene Runentypen (cosmic, nature, water). Diese haben unterschiedliches Aussehen. Von jedem Runentyp werden jeweils zwei Runen gespawned (also insgesamt 6 Runen).
-Bisher verschwinden die restlichen Spitzäxte nicht z. B. wenn eine Spitzaxt aufgehoben wird, noch wird das nicht im Inventar gespeichert.
+Die restlichen gespawnten Items des gleichen Typs verschwinden von der Map, sobald ein Item des Typs aufgehoben wurde (Spielerin hebt Angel auf --> alle anderen Angeln auf der Map verschwinden). Funktioniert auch mit den jeweiligen Runentypen. 
+Noch wird das nicht im Inventar gespeichert.
 
 ---
 
