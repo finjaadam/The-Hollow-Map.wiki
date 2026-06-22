@@ -234,7 +234,8 @@ Die Minispiel-Items sind Angeln, Steinäxte und Runen.
 Auf der Karte spawnen pseudo zufällig (mögliche Spawnpoints festgelegt) die Items.
 Es gibt 3 verschiedene Runentypen (cosmic, nature, water). Diese haben unterschiedliches Aussehen. Von jedem Runentyp werden jeweils zwei Runen gespawned (also insgesamt 6 Runen).
 Die restlichen gespawnten Items des gleichen Typs verschwinden von der Map, sobald ein Item des Typs aufgehoben wurde (Spielerin hebt Angel auf --> alle anderen Angeln auf der Map verschwinden). Funktioniert auch mit den jeweiligen Runentypen. 
-Noch wird das nicht im Inventar gespeichert.
+
+Items die aufgenommen wurden, werden im Inventar gespeichert. Statt des schwarz weißen "Slots" in der UI, wird ein buntes Bild vom Item angezeigt, wenn das Item aufgehoben wurde.
 
 ---
 
