@@ -237,6 +237,8 @@ Die restlichen gespawnten Items des gleichen Typs verschwinden von der Map, soba
 
 Items die aufgenommen wurden, werden im Inventar gespeichert. Statt des schwarz weißen "Slots" in der UI, wird ein buntes Bild vom Item angezeigt, wenn das Item aufgehoben wurde.
 
+Das Angelminispiel kann nur gestartet werden, wenn die Angel im Inventar liegt, z. B.
+
 ---
 
 # Taschenlampe
