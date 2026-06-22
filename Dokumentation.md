@@ -242,7 +242,7 @@ Das Angelminispiel kann nur gestartet werden, wenn die Angel im Inventar liegt, 
 ---
 
 # Taschenlampe
-Der Spieler kann per Taste F eine Taschenlampe für 3 Sekunden aktivieren, die Licht spendet. Andere Spieler und das Monster können dies aber ebenso wahrnehmen. Nach der Verwendung der Taschenlampe kommt es zu einer Cooldown-Zeit von 30 Sekunden, in der der Spieler die Taschenlampe nicht verwenden kann. Wenn das entsprechende Icon wieder sichtbar ist am unteren Bidlschirmrand, kann das Feature wieder aktiviert werden.
+Der Spieler kann per Taste F eine Taschenlampe für 5 Sekunden aktivieren, die Licht spendet. Andere Spieler und das Monster können dies aber ebenso wahrnehmen. Nach der Verwendung der Taschenlampe kommt es zu einer Cooldown-Zeit von 30 Sekunden, in der der Spieler die Taschenlampe nicht verwenden kann. Wenn das entsprechende Icon wieder sichtbar ist am unteren Bidlschirmrand, kann das Feature wieder aktiviert werden.
 
 ---
 
