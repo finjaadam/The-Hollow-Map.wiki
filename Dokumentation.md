@@ -175,9 +175,6 @@ https://sketchfab.com/3d-models/modular-caves-66d33b65d4fc471db78a7e4da2232623
 
 ## Begehbarkeit der Karte
 
-> [!IMPORTANT]
-> Die Begehbarkeit muss noch getestet werden!
-
 Aktuelle Importeinstellung von modular-cave-final.glb:
 - generate physics
 - Body-Type: StaticBody3D
@@ -205,6 +202,12 @@ Zweige liegen am Boden der Sound-Zonen, in denen Holzgeräusche gehört werden s
 
 > [!IMPORTANT]
 > Externe Assets im .gltf Format sollte in einem Ordner res/assets/[asset-name] (z.B. res/assets/camp_fire) gespeichert werden, damit deren meist gleichnamige scene.bin Dateien sich nicht gegenseitig überschreiben. Daraus würde ein missing-dependencies-Fehler resultieren, der erst nach einem Neuimport des .gltf-Objekts erkenntlich wird.
+
+## Vorgehensweise der Gestaltung
+Die Texturen der Karte werden in Blender dem Mesh zugewiesen. Dadruch entsetehen harte Kanten bzw. keine fließenden Übergänge von Texturen ineinander. An den Wänden der Höhle wird diese 'harte' Texturierung für den Spieler offensichtlich, was die Immersion hindern kann. Um dem entgegenzuwirken, wird die Naht zwischen unterschiedlichen Texturen mit weiteren 3D-Objekten wie beispielsweise Steinen verdeckt. Dadurch wirken die Regionen der Höhle natürlicher.
+
+> [!IMPORTANT]
+> Genutzte Assets zur Gestaltung der Karte sind ausschließlich freiverfügbare Assets von sketchfab.com. Bei der Auswahl der Assets wird bei 3D-Objekten auf ein möglichst undetailliertes Mesh mit wenigen Knoten geachtet. Außerdem dürfen alle verwendeten Assets - 3D-Objekte sowie Texturen - eine Dateigröße von 100MB nicht übersteigen, da dies den Upload von Dateien auf Github komplizierter machen würde.
 
 ## Ausgänge
 Ansprechpartnerin - Finja
