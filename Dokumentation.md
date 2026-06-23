@@ -198,6 +198,10 @@ Desweiteren...
 Texturen:
 - Woodzone-Boden: https://skfb.ly/pt6ur
 - Sandzone-Boden: https://skfb.ly/pzUzW
+- Stein-Textur (Minigame): https://opengameart.org/content/stone-blocks
+- Powerbar (Minigame): https://bdragon1727.itch.io/basic-pixel-health-bar-and-scroll-bar
+- Mousecursor: https://kenney-assets.itch.io/cursor-pack
+
 Zweige liegen am Boden der Sound-Zonen, in denen Holzgeräusche gehört werden sollen. 
 
 > [!IMPORTANT]
@@ -241,6 +245,13 @@ Die restlichen gespawnten Items des gleichen Typs verschwinden von der Map, soba
 Items die aufgenommen wurden, werden im Inventar gespeichert. Statt des schwarz weißen "Slots" in der UI, wird ein buntes Bild vom Item angezeigt, wenn das Item aufgehoben wurde.
 
 Das Angelminispiel kann nur gestartet werden, wenn die Angel im Inventar liegt, z. B.
+
+## Spitzhacken Minispiel
+
+Für dieses Minispiel muss im ersten Schritt eine Spitzhacke auf der Karte aufgesammelt werden. Im zweiten Schritt muss der Stein zum dazugehörigen Minispiel gefunden werden, um einen Schlüssel zu erhalten. Der Spieler kann das Minispiel per Taste E auf den Stein starten.
+Dabei erscheint ein Fenster mit einem Steinfeld auf der linken Seite und einer Powerbar auf der rechten Seite.
+Mit der linken Maustaste kann die Kraft pro Schlag aufgeladen werden. Bei geringer Aufladung werden nur wenige Steine im Steinfeld zerstört. Bei großer Aufladung werden mehrere Steine zerstört.
+Ein Schlüssel ist unter einem der Steine zufällig versteckt.
 
 ---
 
