@@ -288,6 +288,11 @@ In diesem Skript kann außerdem über drei Variablen Einstellungen getätigt wer
 - `detector_radius` – Reichweite der unsichtbaren Kugel, die nach Fußboden-Regionen sucht
 - `detector_offset` – Position dieser Kugel relativ zum Spieler
 
+## Monster Proximity (Verfolgung)
+Ansprechpartner - Emma
+
+Der `MonsterProximityController.gd` überwacht die Distanz des Spielers zum Monster. Sobald das Monster in den 15‑Meter‑Radius eintritt, werden Herzschlag‑ und Chase‑Music geloopt abgespielt und beim Verlassen nach 5 Sekunden wieder gestoppt. Zusätzlich brüllt das Monster in zufälligen Abständen zwischen 3 und 10 Sekunden, solange es in Reichweite ist. Der Jumpscare-Sound wird nur ausgelöst, wenn alle drei Bedingungen erfüllt sind: Das Monster ist maximal 5 Meter entfernt, der Jumpscare wurde bei dieser Annäherung noch nicht abgespielt, und der Spieler hat tatsächlich Sichtkontakt – dafür wird sowohl die Blickrichtung der Kamera als auch geprüft, dass keine Wand dazwischen ist. Das ganze Proximity‑System läuft nur für den lokalen Spieler und nutzt RaytracedAudioPlayer3D für positionsbasiertes Audio.
+
 ## Menü
 Ansprechpartner - Emma
 
