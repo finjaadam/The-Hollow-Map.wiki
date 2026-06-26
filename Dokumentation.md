@@ -68,6 +68,10 @@ Anschließend kann nämlich in der animation_library eine neue AKTION hinzugefü
 
 Für mehr Info gerne [dieses Video](https://www.youtube.com/watch?v=Eo0QKDzJ4eo&t=406s) abchecken.
 
+## Spielhinweis
+Player erhalten bei Spielstart den Hinweis "Findet alle Schlüssel."
+Wenn alle Schlüssel gefunden wurden, erhalten sie: "Findet gemeinsam einen Ausgang."
+
 ---
 
 # Proximity Voice Chat
@@ -154,6 +158,9 @@ Es wurde der Monster-Node eine AnimationTree-Node hinzugefügt. Diese steuert di
 - Parameters > 'Playback' = AnimationNodeStateMachinePlayback
 - Active = true
 - Animation "mixamo_com" (Idle-Animation) im Tab 'AnimationTree' von der Node AnimationTree hinzugefügt und mit Start verbunden.
+
+## Spielhinweis
+Das Monster erhält bei Spielstart den Hinweis "Finde alle Menschen und vernichte sie."
 
 ---
 # Karte
