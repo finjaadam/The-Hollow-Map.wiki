@@ -69,8 +69,8 @@ Anschließend kann nämlich in der animation_library eine neue AKTION hinzugefü
 Für mehr Info gerne [dieses Video](https://www.youtube.com/watch?v=Eo0QKDzJ4eo&t=406s) abchecken.
 
 ## Spielhinweis
-Player erhalten bei Spielstart den Hinweis "Findet alle Schlüssel."
-Wenn alle Schlüssel gefunden wurden, erhalten sie: "Findet gemeinsam einen Ausgang."
+Player erhalten bei Spielstart den Hinweis "Findet alle Schlüssel." bzw. "Finde einen Schluessel."
+Wenn alle Schlüssel gefunden wurden, erhalten sie: "Findet gemeinsam einen Ausgang." bzw. "Finde einen Ausgang."
 
 ---
 
