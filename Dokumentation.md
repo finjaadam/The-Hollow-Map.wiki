@@ -265,16 +265,18 @@ Ein Schlüssel ist unter einem der Steine zufällig versteckt.
 Zuerst muss im Höhlensystem eine Angel gefunden und aufgesammelt werden. Danach kann mit einer in der Höhle platzierten Felsspalte per Taste "E" interagiert werden, was das Spielfenster öffnet. Es wird eine schwarz-weiß Felsspalte dargestellt, wobei oben eine Angel platziert ist. Der Maus-Cursor fungiert als Angelhaken und kann bewegt werden. Am Boden der Felsspalte befindet sich ein Schlüssel, der hochgeangelt werden soll. Man bewegt also die Maus zum Schlüssel, aber muss dabei vorsichtig agieren. Wenn man mit dem Haken eine Felswand berührt, wird in der Spielwelt ein Ton abgespielt, das dem Monster verraten kann, wo man sich grade befindet. Am Ende des Spiels ist der Schlüssel eingesammelt und es schließt sich automatisch. Die Höhlenspalte verschwindet ebenso.
 
 ## Runen Minispiel
+Ansprechpartner - Janek und Julia
 
+Das Minispiel wird freigeschalten, wenn das Team alle 3 Runen-Typen auf der Map gesammelt hat. Danach kann man mit dem Obelisken interagieren, und es öffnet sich das Minispiel. Dort sieht man 3x3 Felder, in denen zufällig eine entsättigte und transparente Variante der drei Runen erscheint. Man muss sich merken, welche Rune in welches Feld kommen soll, und von rechts dann die Runen in die richtigen Felder ziehen. Macht man einen Fehler ertönt ein lautes Geräusch, und das Spiel setzt sich zurück. Schafft man es erhält man einen Schlüssel und das Spiel wird geschlossen und verschwindet von der Map.
+
+### Assets
+Ansprechpartnerin - Sandra
 
 Die 3D-Modelle für die Runen Assets von Sketchfab sind zu finden unter:
 * [Low Poly Fantasy Rune Stone](https://sketchfab.com/3d-models/low-poly-fantasy-rune-stone-b78539a01fce41fea5d4ad1d1afd7b83)
 * [Nature Rune - Runescape](https://sketchfab.com/3d-models/nature-rune-runescape-faa7319f30df41a5ab6bc4396afa250f)
 * [Water Rune - Runescape](https://sketchfab.com/3d-models/water-rune-runescape-b62ec069ec2d476db1cdd41393dc301c)
 * [Cosmic Rune - Runescape](https://sketchfab.com/3d-models/cosmic-rune-runescape-50aae099105343619c430e6a46d3ae1d)
-
-
-Text hier einfügen.
 
 ---
 
