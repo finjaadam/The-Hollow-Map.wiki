@@ -266,6 +266,14 @@ Zuerst muss im Höhlensystem eine Angel gefunden und aufgesammelt werden. Danach
 
 ## Runen Minispiel
 
+
+Die 3D-Modelle für die Runen Assets von Sketchfab sind zu finden unter:
+* [Low Poly Fantasy Rune Stone](https://sketchfab.com/3d-models/low-poly-fantasy-rune-stone-b78539a01fce41fea5d4ad1d1afd7b83)
+* [Nature Rune - Runescape](https://sketchfab.com/3d-models/nature-rune-runescape-faa7319f30df41a5ab6bc4396afa250f)
+* [Water Rune - Runescape](https://sketchfab.com/3d-models/water-rune-runescape-b62ec069ec2d476db1cdd41393dc301c)
+* [Cosmic Rune - Runescape](https://sketchfab.com/3d-models/cosmic-rune-runescape-50aae099105343619c430e6a46d3ae1d)
+
+
 Text hier einfügen.
 
 ---
