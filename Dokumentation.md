@@ -274,9 +274,10 @@ Zuerst muss im Höhlensystem eine Angel gefunden und aufgesammelt werden. Danach
 Das Minispiel ist zwei Mal auf der Karte platziert.
 
 ## Runen Minispiel
-Ansprechpartner - Janek und Julia
+Ansprechpartner - Janek und Finja
 
 Das Minispiel wird freigeschalten, wenn das Team alle 3 Runen-Typen auf der Map gesammelt hat. Danach kann man mit dem Obelisken interagieren, und es öffnet sich das Minispiel. Dort sieht man 3x3 Felder, in denen zufällig eine entsättigte und transparente Variante der drei Runen erscheint. Man muss sich merken, welche Rune in welches Feld kommen soll, und von rechts dann die Runen in die richtigen Felder ziehen. Macht man einen Fehler ertönt ein lautes Geräusch, und das Spiel setzt sich zurück. Schafft man es erhält man einen Schlüssel und das Spiel wird geschlossen und verschwindet von der Map.
+Das Minispiel ist zwei Mal auf der Map platziert.
 
 ### Assets
 Ansprechpartnerin - Sandra
