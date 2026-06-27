@@ -257,6 +257,7 @@ Für dieses Minispiel muss im ersten Schritt eine Spitzhacke auf der Karte aufge
 Dabei erscheint ein Fenster mit einem Steinfeld auf der linken Seite und einer Powerbar auf der rechten Seite.
 Mit der linken Maustaste kann die Kraft pro Schlag aufgeladen werden. Bei geringer Aufladung werden nur wenige Steine im Steinfeld zerstört. Bei großer Aufladung werden mehrere Steine zerstört.
 Ein Schlüssel ist unter einem der Steine zufällig versteckt.
+Das Minispiel ist zwei Mal auf der Karte platziert.
 
 ### Assets
 
@@ -270,6 +271,7 @@ Die verwendeten Assets sind hier zu finden:
 ## Angel Minispiel
 
 Zuerst muss im Höhlensystem eine Angel gefunden und aufgesammelt werden. Danach kann mit einer in der Höhle platzierten Felsspalte per Taste "E" interagiert werden, was das Spielfenster öffnet. Es wird eine schwarz-weiß Felsspalte dargestellt, wobei oben eine Angel platziert ist. Der Maus-Cursor fungiert als Angelhaken und kann bewegt werden. Am Boden der Felsspalte befindet sich ein Schlüssel, der hochgeangelt werden soll. Man bewegt also die Maus zum Schlüssel, aber muss dabei vorsichtig agieren. Wenn man mit dem Haken eine Felswand berührt, wird in der Spielwelt ein Ton abgespielt, das dem Monster verraten kann, wo man sich grade befindet. Am Ende des Spiels ist der Schlüssel eingesammelt und es schließt sich automatisch. Die Höhlenspalte verschwindet ebenso.
+Das Minispiel ist zwei Mal auf der Karte platziert.
 
 ## Runen Minispiel
 Ansprechpartner - Janek und Julia
