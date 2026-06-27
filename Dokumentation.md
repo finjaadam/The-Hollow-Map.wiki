@@ -151,7 +151,7 @@ Das Monster steht aktuell in der Mitte der Karte, wo lediglich seine Idle-Animat
 
 Das Monster soll ein spielbarer Charakter werden. In Vorbereitung darauf wurde eine CharacterBody3D-Node "Monster" in der Szene "map" erstellt. Dieser wurde die blob_monster.tscn, eine CollisionShape3D und ein AnimationTree untergeordnet.
 
-##Animation
+## Animation
 Im importierten Modell war bereits eine Animation vorhanden "mixamo_com". In den erweiterten Importeinstellungen des Modells wurde die Loop-Eigenschaft der Animation auf 'linear' gestellt.
 Es wurde der Monster-Node eine AnimationTree-Node hinzugefügt. Diese steuert die Animation des Monsters. Desweiteren wurden in ihr die wesentlichen Eigenschaften zugewiesen:
 - Anim Player = AnimationPlayer (des Monstes)
@@ -205,9 +205,6 @@ Desweiteren...
 Texturen:
 - Woodzone-Boden: https://skfb.ly/pt6ur
 - Sandzone-Boden: https://skfb.ly/pzUzW
-- Stein-Textur (Minigame): https://opengameart.org/content/stone-blocks
-- Powerbar (Minigame): https://bdragon1727.itch.io/basic-pixel-health-bar-and-scroll-bar
-- Mousecursor: https://kenney-assets.itch.io/cursor-pack
 
 Zweige liegen am Boden der Sound-Zonen, in denen Holzgeräusche gehört werden sollen. 
 
@@ -254,11 +251,21 @@ Items die aufgenommen wurden, werden im Inventar gespeichert. Statt des schwarz 
 Das Angelminispiel kann nur gestartet werden, wenn die Angel im Inventar liegt, z. B.
 
 ## Spitzhacken Minispiel
+Ansprechpartner - Aaron
 
 Für dieses Minispiel muss im ersten Schritt eine Spitzhacke auf der Karte aufgesammelt werden. Im zweiten Schritt muss der Stein zum dazugehörigen Minispiel gefunden werden, um einen Schlüssel zu erhalten. Der Spieler kann das Minispiel per Taste E auf den Stein starten.
 Dabei erscheint ein Fenster mit einem Steinfeld auf der linken Seite und einer Powerbar auf der rechten Seite.
 Mit der linken Maustaste kann die Kraft pro Schlag aufgeladen werden. Bei geringer Aufladung werden nur wenige Steine im Steinfeld zerstört. Bei großer Aufladung werden mehrere Steine zerstört.
 Ein Schlüssel ist unter einem der Steine zufällig versteckt.
+
+### Assets
+
+Die verwendeten Assets sind hier zu finden:
+
+* [Spitzhacken-Sound](https://opengameart.org/content/mining-pick)
+* [Stein-Textur](https://opengameart.org/content/stone-blocks)
+* [Powerbar](https://bdragon1727.itch.io/basic-pixel-health-bar-and-scroll-bar)
+* [Mousecursor](https://kenney-assets.itch.io/cursor-pack)
 
 ## Angel Minispiel
 
