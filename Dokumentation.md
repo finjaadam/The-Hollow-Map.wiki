@@ -323,10 +323,35 @@ In diesem Skript kann außerdem über drei Variablen Einstellungen getätigt wer
 - `detector_radius` – Reichweite der unsichtbaren Kugel, die nach Fußboden-Regionen sucht
 - `detector_offset` – Position dieser Kugel relativ zum Spieler
 
+### Sounds
+Die verwendeten Sounddateien sind auf pixabay.com zu finden unter:
+1. Sand-Zone:
+- https://www.sfxlibrary.com/sound/21/footstep+on+sand+1/
+- https://www.sfxlibrary.com/sound/22/footstep+on+sand+2/
+- https://www.sfxlibrary.com/sound/23/footstep+on+sand+3/
+- https://www.sfxlibrary.com/sound/24/footstep+on+sand+4/
+2. Kies-Zone:
+- https://pixabay.com/sound-effects/film-special-effects-gravelfootstep001-100259/
+- https://pixabay.com/sound-effects/film-special-effects-gravelfootstep002-100261/
+- https://pixabay.com/sound-effects/film-special-effects-gravelfootstep003-47147/
+3. Holz-Zone:
+- https://pixabay.com/sound-effects/film-special-effects-steps-on-undergrowth-31318/
+4. Wasser-Zone:
+- https://pixabay.com/sound-effects/nature-puddle-light-footsteps-505028/
+5. Stein-Zone:
+- https://pixabay.com/sound-effects/film-special-effects-footsteps-stone-68257/
+
+
 ## Monster Proximity (Verfolgung)
 Ansprechpartner - Emma
 
 Der `MonsterProximityController.gd` überwacht die Distanz des Spielers zum Monster. Sobald das Monster in den 15‑Meter‑Radius eintritt, werden Herzschlag‑ und Chase‑Music geloopt abgespielt und beim Verlassen nach 5 Sekunden wieder gestoppt. Zusätzlich brüllt das Monster in zufälligen Abständen zwischen 3 und 10 Sekunden, solange es in Reichweite ist. Der Jumpscare-Sound wird nur ausgelöst, wenn alle drei Bedingungen erfüllt sind: Das Monster ist maximal 5 Meter entfernt, der Jumpscare wurde bei dieser Annäherung noch nicht abgespielt, und der Spieler hat tatsächlich Sichtkontakt – dafür wird sowohl die Blickrichtung der Kamera als auch geprüft, dass keine Wand dazwischen ist. Das ganze Proximity‑System läuft nur für den lokalen Spieler und nutzt RaytracedAudioPlayer3D für positionsbasiertes Audio.
+
+### Sounds
+Die verwendeten Sounddateien sind auf pixabay.com zu finden unter:
+- https://pixabay.com/sound-effects/horror-jumpscare-v3-335600/
+- https://pixabay.com/sound-effects/musical-sfx-custom-version-of-jaws-theme-cinematic-sound-effect-461780/
+- https://pixabay.com/sound-effects/people-heartbeat-87754/
 
 ## Menü
 Ansprechpartner - Emma
@@ -340,6 +365,14 @@ _Zusätzlich ist es wichtig zu wissen, dass ..._
 
 - Die **Hauptmenü-Szenen** fügen sich in `_ready()` mit `add_to_group("main_menu")` zur gleichnamigen Gruppe hinzu. Szenen außerhalb dieser Gruppe lösen keine Menü-Hintergrund-Musik aus.
 
+### Sounds
+Die verwendeten Sounddateien sind auf pixabay.com zu finden unter:
+- https://pixabay.com/sound-effects/nature-sound-of-a-drop-of-water-131023/
+- https://pixabay.com/sound-effects/film-special-effects-caveatmosphere-72636/
+- https://pixabay.com/sound-effects/film-special-effects-cave-taps-89098/
+- https://pixabay.com/sound-effects/soft-wind-477404/
+- https://pixabay.com/sound-effects/people-heartbeat-87754/
+
 ## Sounds für Assets & Atmosphäre
 Ansprechpartner - Emma
 
@@ -347,11 +380,33 @@ Assets:
 - Lagerfeuer: In der Nähe ist ein entsprechendes Knistern der Glut/des Lagerfeuers zu hören.
 - Jukebox: Beim Berühren der Jukebox wird kurz ein von drei Sounds zufällig abgespielt. Dadurch können andere auf den Spieler aufmerksam werden.
 
+### Sounds
+Die verwendeten Sounddateien sind auf pixabay.com zu finden unter:
+1. Lagerfeuer: 
+- https://pixabay.com/sound-effects/film-special-effects-fireplace-sound-1-199846/
+2. Jukebox: 
+- https://pixabay.com/sound-effects/musical-intro-music-black-box-brand-jingle-13222/
+- https://pixabay.com/sound-effects/musical-intro-music-black-box-edm-sound-effect-12213/
+
 Atmosphäre:
 
 Im ``AreaSoundManager.gd`` wird beim Start ein default RaytracedAudioPlayer3D generiert, der als Basis-Atmomsphäre konstant einen Sound abspielt. Dieser ist speziell für alle default Zonen (Stein) ausgelegt. Sobald der Spieler eine spezifische Sound-Region betritt (z. B. Wasser- oder Waldgebiet), wird ein Tween gestartet, das das Default-Ambient innerhalb von 3 Sekunden auf -80 dB herunterblendet. Dadurch entsteht akustischer Platz für die eigenen Klänge dieser Zone (etwa plätscherndes Wasser oder Wind). Verlässt der Spieler die Zone, wird die Lautstärke über ebenfalls 3 Sekunden wieder auf -20 dB hoch gefahren, sodass die Basis-Atmosphäre zurückkehrt.
 
 Jede ``MapArea.gd`` ist eine spezifische Sound-Zone auf der Karte und erzeugt beim Betreten ihre eigene Ambient-Atmosphäre. Dazu iteriert sie über ein Array von Sounds und legt für jeden Eintrag einen eigenen RaytracedAudioPlayer3D in der Zonenmitte (default) an. Jeder Player übernimmt die exportierten Einstellungen für Lautstärke, Tonhöhe, Reichweite und Position.
+
+### Sounds
+Die verwendeten Sounddateien sind auf pixabay.com zu finden unter:
+1. Sandzone:
+- https://pixabay.com/sound-effects/film-special-effects-stick-scratching-sand-92827/
+- https://pixabay.com/sound-effects/film-special-effects-pouring-sand-onto-sand-8-seconds-291368/
+2. Kies-Zone:
+- https://pixabay.com/sound-effects/film-special-effects-gravel-stone-dirt-debris-falling-small-1-3-36216/
+3. Holz-Zone:
+- https://pixabay.com/sound-effects/film-special-effects-wood-creak-72307/
+4. Wasser-Zone:
+- https://pixabay.com/sound-effects/nature-droplets-in-a-cave-482871/
+5. Stein-Zone: 
+- https://pixabay.com/sound-effects/film-special-effects-stone-creek-43557/
 
 # Menu Design
 
