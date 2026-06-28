@@ -387,6 +387,8 @@ Die verwendeten Sounddateien sind auf pixabay.com zu finden unter:
 2. Jukebox: 
 - https://pixabay.com/sound-effects/musical-intro-music-black-box-brand-jingle-13222/
 - https://pixabay.com/sound-effects/musical-intro-music-black-box-edm-sound-effect-12213/
+3. Exit Door:
+- https://pixabay.com/sound-effects/film-special-effects-fairy-sound-6469/
 
 ### Atmosphäre:
 Im ``AreaSoundManager.gd`` wird beim Start ein default RaytracedAudioPlayer3D generiert, der als Basis-Atmomsphäre konstant einen Sound abspielt. Dieser ist speziell für alle default Zonen (Stein) ausgelegt. Sobald der Spieler eine spezifische Sound-Region betritt (z. B. Wasser- oder Waldgebiet), wird ein Tween gestartet, das das Default-Ambient innerhalb von 3 Sekunden auf -80 dB herunterblendet. Dadurch entsteht akustischer Platz für die eigenen Klänge dieser Zone (etwa plätscherndes Wasser oder Wind). Verlässt der Spieler die Zone, wird die Lautstärke über ebenfalls 3 Sekunden wieder auf -20 dB hoch gefahren, sodass die Basis-Atmosphäre zurückkehrt.
