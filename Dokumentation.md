@@ -376,7 +376,7 @@ Die verwendeten Sounddateien sind auf pixabay.com zu finden unter:
 ## Sounds für Assets & Atmosphäre
 Ansprechpartner - Emma
 
-Assets:
+### Assets:
 - Lagerfeuer: In der Nähe ist ein entsprechendes Knistern der Glut/des Lagerfeuers zu hören.
 - Jukebox: Beim Berühren der Jukebox wird kurz ein von drei Sounds zufällig abgespielt. Dadurch können andere auf den Spieler aufmerksam werden.
 
@@ -388,8 +388,7 @@ Die verwendeten Sounddateien sind auf pixabay.com zu finden unter:
 - https://pixabay.com/sound-effects/musical-intro-music-black-box-brand-jingle-13222/
 - https://pixabay.com/sound-effects/musical-intro-music-black-box-edm-sound-effect-12213/
 
-Atmosphäre:
-
+### Atmosphäre:
 Im ``AreaSoundManager.gd`` wird beim Start ein default RaytracedAudioPlayer3D generiert, der als Basis-Atmomsphäre konstant einen Sound abspielt. Dieser ist speziell für alle default Zonen (Stein) ausgelegt. Sobald der Spieler eine spezifische Sound-Region betritt (z. B. Wasser- oder Waldgebiet), wird ein Tween gestartet, das das Default-Ambient innerhalb von 3 Sekunden auf -80 dB herunterblendet. Dadurch entsteht akustischer Platz für die eigenen Klänge dieser Zone (etwa plätscherndes Wasser oder Wind). Verlässt der Spieler die Zone, wird die Lautstärke über ebenfalls 3 Sekunden wieder auf -20 dB hoch gefahren, sodass die Basis-Atmosphäre zurückkehrt.
 
 Jede ``MapArea.gd`` ist eine spezifische Sound-Zone auf der Karte und erzeugt beim Betreten ihre eigene Ambient-Atmosphäre. Dazu iteriert sie über ein Array von Sounds und legt für jeden Eintrag einen eigenen RaytracedAudioPlayer3D in der Zonenmitte (default) an. Jeder Player übernimmt die exportierten Einstellungen für Lautstärke, Tonhöhe, Reichweite und Position.
