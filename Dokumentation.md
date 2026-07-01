@@ -21,7 +21,7 @@ Aktuell funktioniert Multiplayer mit einem LobbyID-System und läuft wie folgt a
   - Liste an Spielenden angezeigt
   - "Bereit" gedrückt
   - Servername geändert
-  - Start (wenn alle bereit sind) gedrückt werden kann
+  - Start (wenn alle bereit sind **UND** mindestens 2 Spielende in der Lobby sind) gedrückt werden kann
 6. Nach Start werden alle Spielende in die Welt teleportiert und jeweils einer Rolle (Spielende, Monster) zugeordnet
 
 Aktuell ist jeder erstellte Server frei zugänglich.
