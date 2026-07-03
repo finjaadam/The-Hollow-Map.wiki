@@ -4,7 +4,6 @@ The Hollow Map ist ein Projekt von Studenten des Moduls "Game-Design and Game-De
 
 Die Hauptidee des Spiels besteht darin, dass Spieler sich anhand von Geräuschen orientieren müssen, und das Spiel daher nicht zwingend ein GUI benötigt.
 
-# Gliederung des Wiki
 * [Dokumentation](dokumentation)
-* [Nutzer-Handbuch](nutzer-handbuch)
+
 
